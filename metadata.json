@@ -1,0 +1,6 @@
+{
+  "name": "UgSOT — upGrad School of Technology",
+  "description": "Complete student campus portal, 1st-year B.E. CSE (AI & ML) LMS, events/fests platform, and teacher/admin command center for Tumkur (SSIT) and Pune (DY Patil) campuses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
